@@ -4,3 +4,9 @@ pytest
 httpx
 ruff
 mypy
+
+sqlalchemy[asyncio]
+asyncpg
+alembic
+pydantic-settings
+
