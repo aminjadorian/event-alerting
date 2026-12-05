@@ -1,4 +1,3 @@
-
 from fastapi.testclient import TestClient
 
 from app import main
@@ -7,7 +6,8 @@ app = main.app
 
 client = TestClient(app)
 
-def test_health_check():
+
+def test_health_check() -> None:
     response = client.get("/api/health")
     assert response.status_code == 200
-    assert response.json() == { "status": "Ok"}
+    assert response.json() == {"status": "Ok"}

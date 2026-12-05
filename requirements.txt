@@ -10,3 +10,6 @@ asyncpg
 alembic
 pydantic-settings
 
+argon2-cffi
+
+pyjwt
